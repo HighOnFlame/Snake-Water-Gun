@@ -1,0 +1,22 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# Python build files
+*.egg-info/
+dist/
+build/
+
+# Environment/secrets files
+.env
+
+# Executable files
+*.exe
